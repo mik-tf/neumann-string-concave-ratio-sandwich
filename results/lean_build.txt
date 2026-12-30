@@ -1,0 +1,31 @@
+⚠ [18250/18258] Replayed NeumannStringConcaveRatioSandwich.TentUniqueness
+warning: NeumannStringConcaveRatioSandwich/TentUniqueness.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18258] Ran NeumannStringConcaveRatioSandwich.TentUniqueness:irArts
+warning: NeumannStringConcaveRatioSandwich/TentUniqueness.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18258] Replayed NeumannStringConcaveRatioSandwich.ConvexBlowup
+warning: NeumannStringConcaveRatioSandwich/ConvexBlowup.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18258] Ran NeumannStringConcaveRatioSandwich.ConvexBlowup:irArts
+warning: NeumannStringConcaveRatioSandwich/ConvexBlowup.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18258] Built NeumannStringConcaveRatioSandwich.PhaseMonotonicity (10s)
+warning: NeumannStringConcaveRatioSandwich/PhaseMonotonicity.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18258] Ran NeumannStringConcaveRatioSandwich.PhaseMonotonicity:irArts
+warning: NeumannStringConcaveRatioSandwich/PhaseMonotonicity.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18256/18258] Built NeumannStringConcaveRatioSandwich (5.6s)
+Build completed successfully (18258 jobs).
+'NeumannStringConcaveRatioSandwich.tent_support_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannStringConcaveRatioSandwich.four_sin_sq_sub_sin_two_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NeumannStringConcaveRatioSandwich.phase_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannStringConcaveRatioSandwich.apex_log_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannStringConcaveRatioSandwich.apex_ratio_decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannStringConcaveRatioSandwich.convex_blowup_ratio_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannStringConcaveRatioSandwich.convex_blowup_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker TentUniqueness PASS
+leanchecker PhaseMonotonicity PASS
+leanchecker ConvexBlowup PASS
+'NeumannStringConcaveRatioSandwich._challenge_match_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannStringConcaveRatioSandwich._challenge_match_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannStringConcaveRatioSandwich._challenge_match_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannStringConcaveRatioSandwich._challenge_match_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+_ChallengeMatch.lean PASS
