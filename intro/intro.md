@@ -2,7 +2,7 @@
 title: "Free ends and sharp pitches: an introduction to eigenvalue ratios of concave vibrating strings"
 description: "A plain-language introduction to the paper: why a free-ended string with a concave density always keeps its first two vibration frequencies within a sharp universal band, whereas a convex density can stretch the ratio arbitrarily high."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Neumann concave string eigenvalue ratios"
 
 **Keywords.** vibrating string; Neumann eigenvalues; eigenvalue ratio; concave density; Bessel functions; Sturm-Liouville theory.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822996](https://doi.org/10.5281/zenodo.25822996). This text is licensed under CC BY 4.0.*
 
 # Free ends versus clamped ends {#sec.free}
 

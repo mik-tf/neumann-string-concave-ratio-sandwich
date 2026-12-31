@@ -2,7 +2,7 @@
 title: "Sharp Two-Sided Concave Eigenvalue Ratio Sandwich and Convex Blowup for the Neumann Vibrating String"
 description: "Sharp universal two-sided bounds on the ratio of the first two positive Neumann eigenvalues of an inhomogeneous vibrating string with continuous nonnegative concave density and no symmetry assumption, contrasted with blowup for symmetric convex densities."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B24, 49R05 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822996](https://doi.org/10.5281/zenodo.25822996). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -393,7 +393,7 @@ Theorem \ref{thm:sandwich} settles the sharp two-sided bounds on $\lambda_2(\rho
 
 # Code and data {#sec.code}
 
-This archive holds the Lean 4 formalization (`lean/`, including `lean/Challenge.lean`), pure-Python verification and figure scripts (`code/`), archived check outputs and Lean build log (`results/`), figures (`figures/`), and companion introduction (`intro/`). Scripts use Python 3 (NumPy, `mpmath`, Matplotlib): `make check` runs the verification and boundary-scan scripts, `make figures` redraws both figures, `make pdf` compiles both PDFs via `mdtexpdf`, and `make lean` builds the Lean 4 project (`lean/`). The code and data are archived at https://github.com/mik-tf/neumann-string-concave-ratio-sandwich; the archived DOI is added in version 1.0.1.
+This archive holds the Lean 4 formalization (`lean/`, including `lean/Challenge.lean`), pure-Python verification and figure scripts (`code/`), archived check outputs and Lean build log (`results/`), figures (`figures/`), and companion introduction (`intro/`). Scripts use Python 3 (NumPy, `mpmath`, Matplotlib): `make check` runs the verification and boundary-scan scripts, `make figures` redraws both figures, `make pdf` compiles both PDFs via `mdtexpdf`, and `make lean` builds the Lean 4 project (`lean/`). The code and data are archived at https://github.com/mik-tf/neumann-string-concave-ratio-sandwich (DOI: 10.5281/zenodo.25822996).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

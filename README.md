@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822996.svg)](https://doi.org/10.5281/zenodo.25822996)
+
+Archived at [doi:10.5281/zenodo.25822996](https://doi.org/10.5281/zenodo.25822996).
 
 For the one-dimensional inhomogeneous Neumann vibrating string `-u'' = lambda rho(x) u` on `[-1, 1]` with `u'(+-1) = 0` and continuous nonnegative concave density `rho` (positive on `(-1, 1)`, with no symmetry assumption), the first two positive Neumann eigenvalues satisfy the sharp universal sandwich `(j_{2/3, 1} / j_{-1/3, 1})^2 <= lambda_2(rho) / lambda_1(rho) <= 4`, whereas symmetric convex densities `rho_n(x) = (n + 1)|x|^n + n^{-2}` drive `lambda_2(rho_n) / lambda_1(rho_n)` to infinity.
 
@@ -39,7 +43,7 @@ The three formal Lean 4 proof modules (`lean/NeumannStringConcaveRatioSandwich/`
 
 ## Cite as
 
-Michaël Perreault, *Sharp Two-Sided Concave Eigenvalue Ratio Sandwich and Convex Blowup for the Neumann Vibrating String*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Sharp Two-Sided Concave Eigenvalue Ratio Sandwich and Convex Blowup for the Neumann Vibrating String*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
